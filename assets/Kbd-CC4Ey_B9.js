@@ -1,0 +1,1 @@
+import{j as r,n}from"./index-DwK2lhP1.js";function s({className:e,...t}){return r.jsx("kbd",{className:n("inline-flex h-5 min-w-5 items-center justify-center rounded border border-border-strong bg-surface-muted px-1.5 font-mono text-[11px] text-fg-muted",e),...t})}export{s as K};
