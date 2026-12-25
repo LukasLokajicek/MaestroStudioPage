@@ -37,7 +37,7 @@ export class Reader {
         }
     }
     /**
-     * `straighten`: takes the perspective and the shadows off photos of a sheet first, or flattens a bent page. Without it, the results are
+     * `straighten`: turns pictures the right way up, reads both pages of an open book, and takes the perspective and the shadows off photos of a sheet first, or flattens a bent page. Without it, the results are
      * those of native homr.
      * @param {boolean} straighten
      */
@@ -284,6 +284,9 @@ function __wbg_get_imports() {
         __wbg_then_e3f7f2d365708be8: function(arg0, arg1) {
             const ret = arg0.then(arg1);
             return ret;
+        },
+        __wbg_turn_7faac4d73c2b426f: function(arg0, arg1) {
+            arg0.turn(arg1);
         },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
             // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 26, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
