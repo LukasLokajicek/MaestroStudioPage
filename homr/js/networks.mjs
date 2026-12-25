@@ -83,6 +83,12 @@ export class Networks {
   /** May be replaced: called with the stage, the parts done and all parts. */
   progress(_stage, _done, _total) {}
 
+  /** May be replaced: called before each page of an open book, see Half in homr-wasm. */
+  half(_half) {}
+
+  /** May be replaced: called with a small picture of the page after a stage, see StepPicture in homr-wasm. */
+  picture(_picture) {}
+
   /** Frees what is kept from the last call. Reader has no use for it between pages. */
   free() {
     freeTensors(this.#given);
