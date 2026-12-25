@@ -1,0 +1,1 @@
+import{u as e}from"./IconButton-DIVCAnjQ.js";import{t}from"./react-Bes-UY5S.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`kbd`,{className:e(`inline-flex h-5 min-w-5 items-center justify-center rounded border border-border-strong bg-surface-muted px-1.5 font-mono text-[11px] text-fg-muted`,t),...r})}export{r as t};
